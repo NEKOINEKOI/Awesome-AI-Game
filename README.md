@@ -59,3 +59,17 @@
 欢迎通过 Issues 提交失效链接、补充素材和可复现的踩坑经验；通过 PR 修改时请参照[资源收录标准](templates/资源收录标准.md)。
 
 原创文档采用 [CC BY-NC-SA 4.0](LICENSE)。第三方链接、素材、代码、商标分别遵循原权利方条款。使用知识学习或独立创作游戏，不会仅因参考本仓库而自动使游戏适用此许可证；复制、改编本文档或第三方素材时另行核验授权。
+
+---
+
+## 关注智井AI
+
+如果这份知识库对你有帮助，欢迎关注公众号和视频号，一起交流 AI 与游戏创作。
+
+<div align="center">
+
+| 公众号「智井AI」 | 视频号「智井AI」 |
+| :---: | :---: |
+| <img src="./docs/assets/wechat-public-account.png" alt="智井AI 公众号二维码" width="240" /> | <img src="./docs/assets/video-channel.png" alt="智井AI 视频号二维码" width="240" /> |
+
+</div>
