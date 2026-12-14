@@ -8,7 +8,7 @@
 
 公众号：智井AI
 
-**在线阅读**：网页版叫「AI 游戏白皮书」。开启 GitHub Pages 后，访问 `https://<用户名>.github.io/Awesome-AI-Game/` 可直接以网页形式阅读全部「给人看」的内容（侧边栏目录、全文搜索、紫色主题）。网页由 `docs/index.html` 生成；源文件变动后运行 `pip install markdown && python docs/build_site.py` 更新（在仓库根目录执行）。
+**在线阅读**：网页版叫「AI 游戏白皮书」。访问 `https://nekoinekoi.github.io/Awesome-AI-Game/` 可直接以网页形式阅读全部「给人看」的内容（侧边栏目录、全文搜索、紫色主题）。网页由 `docs/index.html` 生成；源文件变动后运行 `pip install markdown && python docs/build_site.py` 更新（在仓库根目录执行）。
 
 ## 快速开始
 
