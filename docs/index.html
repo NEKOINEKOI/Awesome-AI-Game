@@ -199,6 +199,13 @@ body{background:var(--paper)}.topbar{background:#f9f8f5;border-bottom:1px solid 
 article.md{color:#403a40;max-width:760px}article.md h1{font-family:var(--serif);color:#2d2530}article.md h2{color:#4f345a}article.md h3{color:#4f345a}article.md strong{background:#f0eaf1}article.md blockquote{background:#f5f1f4}.footer{color:#81777f}
 @media(max-width:820px){.main{padding:24px 20px 72px}.edition-feature{grid-template-columns:1fr;gap:32px;padding:36px 0}.edition-intro h1{font-size:46px}.edition-aside{border-left:0;border-top:1px solid #ddd5db;padding:24px 0 0}.journey{padding-top:44px}.journey-heading{display:block}.journey-heading>p{margin-top:14px}.journey-steps{grid-template-columns:repeat(2,1fr);gap:0 24px}.journey-steps a{border-bottom:1px solid #e1dbe0}.edition-meta,.edition-end{font-size:11px}}
 @media(max-width:420px){.topbar .logo small{display:none}.journey-steps{grid-template-columns:1fr}.edition-meta span:last-child{display:none}}
+
+/* 关注方式 */
+.follow{display:flex;justify-content:space-between;gap:32px;align-items:flex-start;padding:28px 0 32px}.follow-intro h2{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--head-1);margin:0 0 8px}.follow-intro p{font-size:13px;color:var(--ink-3);margin:0}.follow-codes{display:flex;gap:20px}.follow-codes figure{width:168px;margin:0;text-align:center}.follow-codes img{display:block;width:100%;height:auto;background:white}.follow-codes figcaption{margin-top:8px;font-size:13px;color:var(--ink-2)}.footer-credits{border-top:1px solid var(--rule);padding-top:16px;line-height:1.8}@media(max-width:600px){.follow{flex-direction:column;gap:20px}.follow-codes{width:100%;gap:16px}.follow-codes figure{width:min(168px,calc((100% - 16px)/2))}}
+
+.follow-github{display:inline-block;margin-top:16px;padding-bottom:4px;border-bottom:1px solid #ae98ba;color:#67417a;font-size:13px}.follow-github:hover{color:#422251}
+
+.follow-codes figure a{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:3/4;background:#fff}.follow-codes img{width:100%;height:100%;object-fit:contain}
 </style></head><body>
 <header class="topbar">
   <button class="menu-btn" id="menuBtn">目录</button>
@@ -215,7 +222,7 @@ article.md{color:#403a40;max-width:760px}article.md h1{font-family:var(--serif);
     
 <section class="page cover" id="cover" data-group="start">
   <div class="edition">
-    <div class="edition-meta"><span>TOMOAI · 智井AI</span><span>一本关于做游戏的入门指南</span></div>
+    <div class="edition-meta"><span>由 TOMOAI · 智井AI 整理</span><span>一本关于做游戏的入门指南</span></div>
     <div class="edition-feature">
       <div class="edition-intro"><span class="edition-kicker">写给想做游戏的你</span><h1>让想法<br>成为游戏。</h1><p>做游戏并不需要一开始就懂得所有技术。从一个小小的玩法出发，借助 AI，一步步把它变成可以分享的作品。</p><a class="edition-action" href="#page-3">开始阅读零基础路线图 <span aria-hidden="true">→</span></a></div>
       <aside class="edition-aside"><h2>从这里翻开</h2><a href="#page-3"><small>入门</small><b>我还没有做过游戏 <span>↗</span></b></a><a href="#page-1"><small>灵感</small><b>我想找一个游戏点子 <span>↗</span></b></a><a href="#page-24"><small>理解玩法</small><b>我想弄明白游戏机制 <span>↗</span></b></a><a href="#page-39"><small>动手制作</small><b>我需要工具和素材 <span>↗</span></b></a></aside>
@@ -3798,7 +3805,7 @@ article.md{color:#403a40;max-width:760px}article.md h1{font-family:var(--serif);
 </tbody>
 </table></article></section>
     <div class="pager" id="pager"></div>
-    <div class="footer">AI 游戏白皮书 · 由 TOMOAI · 智井AI 整理维护 · 免费开放，仅供学习交流，禁止商用 · 第三方资源遵循各自原始授权</div>
+    <footer class="footer"><div class="follow"><div class="follow-intro"><h2>关注智井AI</h2><p>关注智井AI，了解更多 AI 工具测评与实战方法。</p><a class="follow-github" href="https://github.com/NEKOINEKOI" target="_blank" rel="noopener noreferrer">浏览我的 GitHub 主页 <span aria-hidden="true">↗</span></a></div><div class="follow-codes"><figure><a href="assets/wechat-public-account.png" target="_blank" rel="noopener" aria-label="打开公众号二维码原图"><img src="assets/wechat-public-account.png" alt="智井AI 公众号二维码" loading="lazy"></a><figcaption>公众号 · 智井AI</figcaption></figure><figure><a href="assets/video-channel.png" target="_blank" rel="noopener" aria-label="打开视频号二维码原图"><img src="assets/video-channel.png" alt="智井AI 视频号二维码" loading="lazy"></a><figcaption>视频号 · 智井AI</figcaption></figure></div></div><div class="footer-credits">AI 游戏白皮书 · 由 TOMOAI · 智井AI 整理维护 · 免费开放，仅供学习交流，禁止商用 · 第三方资源遵循各自原始授权</div></footer>
   </main>
 </div>
 <script>

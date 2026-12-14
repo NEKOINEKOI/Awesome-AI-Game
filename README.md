@@ -64,7 +64,7 @@
 
 ## 关注智井AI
 
-如果这份知识库对你有帮助，欢迎关注公众号和视频号，一起交流 AI 与游戏创作。
+我是 TOMOAI（智井AI），持续分享 AI 工具测评和实战方法。如果这份知识库对你有帮助，欢迎关注公众号和视频号，也可以前往 [我的 GitHub 主页](https://github.com/NEKOINEKOI)浏览更多项目。
 
 <div align="center">
 
