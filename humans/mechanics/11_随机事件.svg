@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="100%" role="img" aria-label="随机事件：偶尔来点意外" style="font-family:'PingFang SC','Microsoft YaHei',sans-serif">
+  <rect x="0" y="0" width="760" height="200" fill="#fbf9ff"/>
+  <text x="20" y="26" font-size="13" fill="#9b7dd4" font-weight="600" letter-spacing="1">随机事件：偶尔来点意外</text>
+  <text x="20" y="46" font-size="12" fill="#4f5870">有好有坏，别全是坏消息</text>
+  <rect x="44" y="95" width="128" height="50" fill="#f5f0ff" stroke="#9b7dd4" stroke-width="1.5" rx="4"/>
+  <text x="108" y="125" text-anchor="middle" font-size="13" fill="#25163d" font-weight="600">正常流程中</text>
+  <line x1="174" y1="120" x2="204" y2="120" stroke="#5b21a8" stroke-width="2"/>
+  <polygon points="214,120 196,124 196,116" fill="#5b21a8"/>
+  <rect x="218" y="95" width="128" height="50" fill="#f5f0ff" stroke="#9b7dd4" stroke-width="1.5" rx="4"/>
+  <text x="282" y="125" text-anchor="middle" font-size="13" fill="#25163d" font-weight="600">突然插件事</text>
+  <line x1="348" y1="120" x2="380" y2="120" stroke="#5b21a8" stroke-width="2"/>
+  <polygon points="390,120 371,124 371,116" fill="#5b21a8"/>
+  <rect x="394" y="95" width="128" height="50" fill="#f5f0ff" stroke="#9b7dd4" stroke-width="1.5" rx="4"/>
+  <text x="458" y="125" text-anchor="middle" font-size="13" fill="#25163d" font-weight="600">临时改局面</text>
+  <line x1="524" y1="120" x2="554" y2="120" stroke="#5b21a8" stroke-width="2"/>
+  <polygon points="564,120 546,124 546,116" fill="#5b21a8"/>
+  <rect x="568" y="95" width="128" height="50" fill="#f5f0ff" stroke="#9b7dd4" stroke-width="1.5" rx="4"/>
+  <text x="632" y="125" text-anchor="middle" font-size="13" fill="#25163d" font-weight="600">打破重复</text>
+</svg>

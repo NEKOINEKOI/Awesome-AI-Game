@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="100%" role="img" aria-label="成长曲线" style="font-family:'PingFang SC','Microsoft YaHei',sans-serif">
+  <rect x="0" y="0" width="760" height="260" fill="#fbf9ff"/>
+  <text x="20" y="26" font-size="13" fill="#9b7dd4" font-weight="600" letter-spacing="1">成长曲线</text>
+  <text x="20" y="46" font-size="12" fill="#4f5870">前期快、中期稳、后期慢</text>
+  <line x1="70" y1="210" x2="720" y2="210" stroke="#9b7dd4" stroke-width="1.5"/>
+  <line x1="70" y1="210" x2="70" y2="70" stroke="#9b7dd4" stroke-width="1.5"/>
+  <polyline points="70,210 80,200 91,190 102,181 112,173 122,166 133,159 144,153 154,147 164,141 175,136 186,132 196,128 206,124 217,120 228,117 238,114 248,112 259,109 270,107 280,105 290,103 301,101 312,99 322,98 332,96 343,95 354,94 364,93 374,92 385,91 396,90 406,89 416,88 427,88 438,87 448,86 458,86 469,85 480,85 490,85 500,84 511,84 522,84 532,83 542,83 553,83 564,83 574,82 584,82 595,82 606,82 616,82 626,82 637,81 648,81 658,81 668,81 679,81 690,81" fill="none" stroke="#5b21a8" stroke-width="3"/>
+  <line x1="180" y1="70" x2="180" y2="210" stroke="#9b7dd4" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="180" y="230" text-anchor="middle" font-size="12" fill="#4f5870">前期：快</text>
+  <line x1="430" y1="70" x2="430" y2="210" stroke="#9b7dd4" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="430" y="230" text-anchor="middle" font-size="12" fill="#4f5870">中期：稳</text>
+  <line x1="650" y1="70" x2="650" y2="210" stroke="#9b7dd4" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="650" y="230" text-anchor="middle" font-size="12" fill="#4f5870">后期：慢</text>
+  <text x="72" y="62" font-size="12" fill="#4f5870">强度</text>
+  <text x="700" y="205" font-size="12" fill="#4f5870">时间</text>
+</svg>

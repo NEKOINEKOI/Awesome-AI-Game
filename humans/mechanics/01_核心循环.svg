@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="100%" role="img" aria-label="核心循环" style="font-family:'PingFang SC','Microsoft YaHei',sans-serif">
+  <rect x="0" y="0" width="760" height="260" fill="#fbf9ff"/>
+  <text x="20" y="26" font-size="13" fill="#9b7dd4" font-weight="600" letter-spacing="1">核心循环</text>
+  <text x="20" y="46" font-size="12" fill="#4f5870">玩家反复转的那个小圈</text>
+  <path d="M 250 155 A 130 70 0 1 1 510 155 A 130 70 0 1 1 250 155" fill="none" stroke="#9b7dd4" stroke-width="2"/>
+  <rect x="171" y="135" width="118" height="40" fill="#f5f0ff" stroke="#9b7dd4" stroke-width="1.5" rx="4"/>
+  <text x="230" y="160.0" text-anchor="middle" font-size="13" fill="#25163d" font-weight="600">做一件事</text>
+  <rect x="228" y="66" width="118" height="40" fill="#f5f0ff" stroke="#9b7dd4" stroke-width="1.5" rx="4"/>
+  <text x="287" y="91.06723195278146" text-anchor="middle" font-size="13" fill="#25163d" font-weight="600">拿到奖励</text>
+  <rect x="355" y="49" width="118" height="40" fill="#f5f0ff" stroke="#9b7dd4" stroke-width="1.5" rx="4"/>
+  <text x="414" y="74.30140848271881" text-anchor="middle" font-size="13" fill="#25163d" font-weight="600">变强变多</text>
+  <rect x="457" y="97" width="118" height="40" fill="#f5f0ff" stroke="#9b7dd4" stroke-width="1.5" rx="4"/>
+  <text x="516" y="122.39057053942297" text-anchor="middle" font-size="13" fill="#25163d" font-weight="600">再来一次</text>
+  <text x="380" y="161" text-anchor="middle" font-size="16" fill="#5b21a8" font-weight="700">↻ 一圈接一圈</text>
+</svg>

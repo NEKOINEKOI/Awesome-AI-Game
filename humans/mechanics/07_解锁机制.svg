@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="100%" role="img" aria-label="解锁机制" style="font-family:'PingFang SC','Microsoft YaHei',sans-serif">
+  <rect x="0" y="0" width="760" height="260" fill="#fbf9ff"/>
+  <text x="20" y="26" font-size="13" fill="#9b7dd4" font-weight="600" letter-spacing="1">解锁机制</text>
+  <text x="20" y="46" font-size="12" fill="#4f5870">先给简单的，复杂的以后说</text>
+  <rect x="150" y="70" width="460" height="38" fill="#f5f0ff" stroke="#9b7dd4" stroke-width="1.5" rx="3"/>
+  <text x="380" y="94" text-anchor="middle" font-size="14" fill="#25163d" font-weight="600">一开始：只给你几个</text>
+  <text x="380" y="112" text-anchor="middle" font-size="14" fill="#9b7dd4">↓</text>
+  <rect x="180" y="114" width="400" height="38" fill="#f5f0ff" stroke="#9b7dd4" stroke-width="1.5" rx="3"/>
+  <text x="380" y="138" text-anchor="middle" font-size="14" fill="#25163d" font-weight="600">达到条件：开新内容</text>
+  <text x="380" y="156" text-anchor="middle" font-size="14" fill="#9b7dd4">↓</text>
+  <rect x="210" y="158" width="340" height="38" fill="#faf8ff" stroke="#9b7dd4" stroke-width="1.5" rx="3"/>
+  <text x="380" y="182" text-anchor="middle" font-size="14" fill="#25163d" font-weight="600">再往后：深度玩法</text>
+</svg>

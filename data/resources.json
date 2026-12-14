@@ -1,0 +1,793 @@
+{
+  "version": 2,
+  "fields": [
+    "name",
+    "category",
+    "type",
+    "scene",
+    "free",
+    "license",
+    "official_url",
+    "source_file"
+  ],
+  "resources": [
+    {
+      "name": "Awesome Gamedev Agent Skills",
+      "category": "skills",
+      "type": "Skill 合集",
+      "scene": "策划/角色控制/美术/物理/手感/性能；Godot/Unity/Three.js/Phaser",
+      "free": "开源免费",
+      "license": "Apache-2.0（GitHub 官方标注）",
+      "official_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "source_file": "agents/05_Skills合集.md"
+    },
+    {
+      "name": "PixelCore",
+      "category": "skills",
+      "type": "Skill",
+      "scene": "动态光影像素场景与动画；像素风网站/壁纸/互动网页",
+      "free": "开源免费",
+      "license": "MIT（GitHub 官方标注）",
+      "official_url": "https://github.com/xikhar/pixelcore",
+      "source_file": "agents/05_Skills合集.md"
+    },
+    {
+      "name": "Agentic Gamedev Skills",
+      "category": "skills",
+      "type": "Skill",
+      "scene": "休闲解压小游戏；简单操作+强反馈+音效优化",
+      "free": "开源免费",
+      "license": "MIT（GitHub LICENSE 文件；仓库 54 星，存在）",
+      "official_url": "https://github.com/abagames/agentic-gamedev-skills",
+      "source_file": "agents/05_Skills合集.md"
+    },
+    {
+      "name": "OhMyGame",
+      "category": "open-source",
+      "type": "开源 AI 游戏开发工作台",
+      "scene": "卡牌/闯关/休闲解压；整合策划/代码/美术资产/预览",
+      "free": "软件开源免费，部分模型调用与专属资产生成付费",
+      "license": "Apache-2.0（GitHub 官方标注）",
+      "official_url": "https://github.com/WhiteTowerAI/ohmygame",
+      "extra_urls": [
+        "https://github.com/WhiteTowerAI/ohmygame-examples"
+      ],
+      "source_file": "agents/02_开源项目.md"
+    },
+    {
+      "name": "Phaser Examples",
+      "category": "open-source",
+      "type": "2D 网页游戏框架官方案例库",
+      "scene": "贪吃蛇/打砖块/卡牌/碰撞检测/粒子特效",
+      "free": "免费",
+      "license": "以官网标注为准",
+      "official_url": "https://phaser.io/oss/examples",
+      "source_file": "agents/02_开源项目.md"
+    },
+    {
+      "name": "Godot Demo Projects",
+      "category": "open-source",
+      "type": "Godot 官方示例源码合集",
+      "scene": "2D/3D/角色控制/物理效果",
+      "free": "免费",
+      "license": "MIT（GitHub 官方标注）",
+      "official_url": "https://github.com/godotengine/godot-demo-projects",
+      "source_file": "agents/02_开源项目.md"
+    },
+    {
+      "name": "FreeMoCap",
+      "category": "open-source",
+      "type": "开源无标记动作捕捉",
+      "scene": "摄像头录真人视频提取动作数据；有操作门槛",
+      "free": "开源免费",
+      "license": "AGPL-3.0（GitHub 官方标注，传染性强，商用前看条款）",
+      "official_url": "https://github.com/freemocap/freemocap",
+      "source_file": "agents/02_开源项目.md"
+    },
+    {
+      "name": "glTF Transform",
+      "category": "open-source",
+      "type": "3D 模型处理工具",
+      "scene": "glTF/GLB 简化、贴图压缩、文件优化",
+      "free": "免费",
+      "license": "MIT（GitHub 官方标注）",
+      "official_url": "https://github.com/donmccurdy/glTF-Transform",
+      "extra_urls": [
+        "https://gltf-transform.dev/"
+      ],
+      "source_file": "agents/02_开源项目.md"
+    },
+    {
+      "name": "Kenney",
+      "category": "assets",
+      "type": "2D/3D/UI/图标/道具素材",
+      "scene": "新手首选，通用资产覆盖全",
+      "free": "免费",
+      "license": "CC0，免费商用不用署名",
+      "official_url": "https://kenney.nl/assets",
+      "source_file": "agents/03_资料库与数据源.md"
+    },
+    {
+      "name": "itch.io (免费专区)",
+      "category": "assets",
+      "type": "独立创作者素材",
+      "scene": "2D 游戏；像素风人物/地图/建筑/动画/UI",
+      "free": "免费专区",
+      "license": "逐套标注，商用前确认",
+      "official_url": "https://itch.io/game-assets/free",
+      "source_file": "agents/03_资料库与数据源.md"
+    },
+    {
+      "name": "Quaternius",
+      "category": "assets",
+      "type": "低多边形 3D 资产",
+      "scene": "人物/动物/建筑/武器/植物；部分角色已带动画",
+      "free": "免费",
+      "license": "Quaternius Asset License（QAL）：可商用免署名，不可转售/再分发资产本身",
+      "official_url": "https://quaternius.com/",
+      "source_file": "agents/03_资料库与数据源.md"
+    },
+    {
+      "name": "Poly Pizza",
+      "category": "assets",
+      "type": "低多边形 3D 模型",
+      "scene": "生活用品/食物/交通/植物/建筑；3D 网页/虚拟展厅",
+      "free": "免费",
+      "license": "聚合站，每份模型授权不同，以模型详情页标注为准",
+      "official_url": "https://poly.pizza/",
+      "source_file": "agents/03_资料库与数据源.md"
+    },
+    {
+      "name": "Polyfork",
+      "category": "assets",
+      "type": "低多边形 3D 模型",
+      "scene": "低面数游戏；模型尺寸颜色可 AI 编辑，种类多",
+      "free": "免费（HD 高模与整套 zip 需账号/付费）",
+      "license": "免费低模可商用免署名；网格文件 CC BY 4.0，再分发需保留署名；.mjs 源码与 HD 版本不可再分发",
+      "official_url": "https://polyfork.dev/",
+      "source_file": "agents/03_资料库与数据源.md",
+      "extra_urls": [
+        "https://github.com/lucas-martinic/polyfork-catalog",
+        "https://github.com/lucas-martinic/polyfork-cli"
+      ],
+      "note": "模型以参数化程序形式提供，可调颜色、比例、季节等；提供 REST API 与 MCP 端点，便于 Agent 检索调用"
+    },
+    {
+      "name": "Poly Haven",
+      "category": "assets",
+      "type": "写实 3D 模型/材质/环境光照",
+      "scene": "写实类项目；高精度素材导入前先优化体积",
+      "free": "免费",
+      "license": "CC0，免费商用",
+      "official_url": "https://polyhaven.com/",
+      "source_file": "agents/03_资料库与数据源.md"
+    },
+    {
+      "name": "ambientCG",
+      "category": "assets",
+      "type": "材质素材（木/石/金属/泥土/布料）",
+      "scene": "替换质感偏塑料的地面墙壁",
+      "free": "免费",
+      "license": "CC0，免费商用",
+      "official_url": "https://ambientcg.com/",
+      "source_file": "agents/03_资料库与数据源.md"
+    },
+    {
+      "name": "OpenGameArt",
+      "category": "assets",
+      "type": "2D/3D 美术 + 背景音乐 + 音效",
+      "scene": "缺素材时的补充搜索渠道",
+      "free": "大量免费资源",
+      "license": "逐份标注，商用前确认",
+      "official_url": "https://opengameart.org/",
+      "source_file": "agents/03_资料库与数据源.md"
+    },
+    {
+      "name": "Mixamo",
+      "category": "tools",
+      "type": "角色动画平台（Adobe）",
+      "scene": "自动骨骼绑定；走/跑/跳/攻击等现成动作库",
+      "free": "免费，有 Adobe 账号即可",
+      "license": "以平台标注为准",
+      "official_url": "https://www.mixamo.com/",
+      "source_file": "agents/04_AI工具链.md"
+    },
+    {
+      "name": "Freesound",
+      "category": "tools",
+      "type": "声音素材库",
+      "scene": "脚步/碰撞/环境音/动物叫声",
+      "free": "大量免费素材",
+      "license": "逐份标注，商用前确认",
+      "official_url": "https://freesound.org/",
+      "source_file": "agents/04_AI工具链.md"
+    },
+    {
+      "name": "jsfxr",
+      "category": "tools",
+      "type": "在线音效生成器",
+      "scene": "像素/街机游戏升级/金币/爆炸/跳跃音效",
+      "free": "免费",
+      "license": "页面未标注明确素材授权，商用前自行确认生成音效的权利",
+      "official_url": "https://sfxr.me/",
+      "source_file": "agents/04_AI工具链.md"
+    },
+    {
+      "name": "GitHub Pages",
+      "category": "tools",
+      "type": "静态网页部署",
+      "scene": "无后端网页小游戏，发链接试玩",
+      "free": "免费",
+      "license": "平台服务，遵循 GitHub 服务条款与 Pages 用量限制",
+      "official_url": "https://pages.github.com/",
+      "source_file": "agents/04_AI工具链.md"
+    },
+    {
+      "name": "Cloudflare Pages",
+      "category": "tools",
+      "type": "网页项目部署",
+      "scene": "GitHub Pages 备用渠道；个人网站/小工具",
+      "free": "免费额度",
+      "license": "平台服务，遵循 Cloudflare 服务条款与免费额度限制",
+      "official_url": "https://pages.cloudflare.com/",
+      "source_file": "agents/04_AI工具链.md"
+    },
+    {
+      "name": "OpenGame",
+      "category": "open-source",
+      "type": "超级游戏 Agent 框架",
+      "scene": "25 个可玩模板换皮；逻辑检查/数值模拟/无头试玩；发布微信/抖音/TapTap/itch.io",
+      "free": "开源免费",
+      "license": "Apache-2.0",
+      "official_url": "https://github.com/nexu-io/opengame",
+      "source_file": "agents/02_开源项目.md"
+    },
+    {
+      "name": "Godogen",
+      "category": "open-source",
+      "type": "游戏起始仓库生成器",
+      "scene": "一句话生成 Godot/Bevy/Babylon.js 起始项目，Agent 自动写代码素材并验证",
+      "free": "开源免费",
+      "license": "MIT",
+      "official_url": "https://github.com/htdt/godogen",
+      "source_file": "agents/02_开源项目.md"
+    },
+    {
+      "name": "Game-Creation-Agents (GCA)",
+      "category": "open-source",
+      "type": "端到端浏览器游戏生成流水线（腾讯）",
+      "scene": "自然语言创意到可玩网页游戏；环境要求高，偏进阶",
+      "free": "开源免费",
+      "license": "主体 Apache-2.0（腾讯 LICENSE 文件声明，第三方组件各自授权）",
+      "official_url": "https://github.com/Tencent/Game-Creation-Agents",
+      "source_file": "agents/02_开源项目.md"
+    },
+    {
+      "name": "GameFactory-3A",
+      "category": "open-source",
+      "type": "AI 游戏生成框架（北大 OpenDCAI）",
+      "scene": "文案到可运行工程；适配 UE5/Unity/Godot4/Three.js；偏工程化",
+      "free": "开源免费",
+      "license": "Apache-2.0",
+      "official_url": "https://github.com/OpenDCAI/GameFactory-3A",
+      "source_file": "agents/02_开源项目.md"
+    },
+    {
+      "name": "dsh-game-studio",
+      "category": "open-source",
+      "type": "一句话生成小游戏工作台",
+      "scene": "DeepSeek Harness 侧边栏；换 AI 美术；一键发布 GitHub Pages/Cloudflare",
+      "free": "开源免费",
+      "license": "MIT",
+      "official_url": "https://github.com/ZSeven-W/dsh-game-studio",
+      "source_file": "agents/02_开源项目.md"
+    },
+    {
+      "name": "Claude Code Game Studios",
+      "category": "skills",
+      "type": "Skill + 多 Agent 协作体系",
+      "scene": "49 分层 Agent/74 工作流技能/62 文档模板；Godot/Unity/UE5；需熟悉 Claude Code",
+      "free": "开源免费",
+      "license": "MIT",
+      "official_url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "source_file": "agents/05_Skills合集.md"
+    },
+    {
+      "name": "threejs-game-skills",
+      "category": "skills",
+      "type": "Skill 合集",
+      "scene": "浏览器 3D 游戏；拆任务/玩法/画面/UI/音频；自带脚手架和自动试玩",
+      "free": "开源免费",
+      "license": "MIT",
+      "official_url": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "source_file": "agents/05_Skills合集.md"
+    },
+    {
+      "name": "Unity Skills (官方)",
+      "category": "skills",
+      "type": "Skill 合集（Unity 官方）",
+      "scene": "Unity 编辑器工作流自动化",
+      "free": "开源免费",
+      "license": "Unity Companion License（Unity 官方 LICENSE.md，仅限 Unity 相关项目）",
+      "official_url": "https://github.com/Unity-Technologies/skills",
+      "source_file": "agents/05_Skills合集.md"
+    },
+    {
+      "name": "novel-to-game",
+      "category": "skills",
+      "type": "Skill",
+      "scene": "小说/故事文本改编成互动游戏",
+      "free": "开源免费",
+      "license": "MIT",
+      "official_url": "https://github.com/zenstory-ai/novel-to-game",
+      "source_file": "agents/05_Skills合集.md"
+    },
+    {
+      "name": "Fennara Godot AI",
+      "category": "skills",
+      "type": "Godot AI 聊天与 Agent 工具",
+      "scene": "Godot 开发；MCP 支持 + 内置聊天窗口",
+      "free": "开源免费",
+      "license": "MIT",
+      "official_url": "https://github.com/fennaraOfficial/fennara-godot-ai",
+      "source_file": "agents/05_Skills合集.md"
+    },
+    {
+      "name": "sprite-gen",
+      "category": "tools",
+      "type": "2D 精灵图生成（Skill + CLI）",
+      "scene": "一张角色图生成精灵图集/透明循环动画，自动抠背景排帧",
+      "free": "开源免费",
+      "license": "Apache-2.0",
+      "official_url": "https://github.com/aldegad/sprite-gen",
+      "source_file": "agents/04_AI工具链.md"
+    },
+    {
+      "name": "Unity-MCP (CoplayDev)",
+      "category": "tools",
+      "type": "Unity 编辑器 MCP 桥",
+      "scene": "AI 管理 Unity 资产/场景/脚本/自动化任务",
+      "free": "开源免费",
+      "license": "MIT",
+      "official_url": "https://github.com/CoplayDev/unity-mcp",
+      "source_file": "agents/04_AI工具链.md"
+    },
+    {
+      "name": "Unity-MCP (IvanMurzak)",
+      "category": "tools",
+      "type": "Unity AI 全链路工具（MCP + Skills + CLI）",
+      "scene": "Unity 开发测试闭环；C# 方法一行变工具；token 效率高",
+      "free": "开源免费",
+      "license": "Apache-2.0",
+      "official_url": "https://github.com/IvanMurzak/Unity-MCP",
+      "source_file": "agents/04_AI工具链.md"
+    },
+    {
+      "name": "Godot MCP",
+      "category": "tools",
+      "type": "Godot 引擎 MCP 服务",
+      "scene": "启动编辑器/运行项目/抓调试输出，Agent 驱动 Godot",
+      "free": "开源免费",
+      "license": "MIT",
+      "official_url": "https://github.com/Coding-Solo/godot-mcp",
+      "source_file": "agents/04_AI工具链.md"
+    },
+    {
+      "name": "MCP for Blender",
+      "category": "tools",
+      "type": "Blender MCP 社区插件",
+      "scene": "大模型控制 Blender 建模改场景；GPL-3.0 商用前看条款",
+      "free": "开源免费",
+      "license": "GPL-3.0",
+      "official_url": "https://github.com/ahujasid/mcp-for-blender",
+      "source_file": "agents/04_AI工具链.md"
+    },
+    {
+      "name": "2048",
+      "category": "open-source",
+      "type": "数字合并",
+      "scene": "数字合并、网格状态、滑动输入、重开与分数",
+      "free": "免费",
+      "license": "MIT（原仓库；使用前核验 LICENSE）",
+      "official_url": "https://github.com/gabrielecirulli/2048",
+      "source_file": "agents/02_开源项目.md",
+      "note": "不要默认复用作品名称或外部资产"
+    },
+    {
+      "name": "JavaScript Racer",
+      "category": "open-source",
+      "type": "伪 3D 公路和赛车循环",
+      "scene": "伪 3D 公路和赛车循环参考",
+      "free": "免费",
+      "license": "MIT（GitHub 官方标注）",
+      "official_url": "https://github.com/jakesgordon/javascript-racer",
+      "source_file": "agents/02_开源项目.md",
+      "note": "较早项目可能使用旧 API"
+    },
+    {
+      "name": "Hextris",
+      "category": "open-source",
+      "type": "休闲消除",
+      "scene": "休闲消除、旋转输入、状态与游戏节奏",
+      "free": "免费",
+      "license": "GPL-3.0（仓库 LICENSE.md 正文为 GNU GPL v3）",
+      "official_url": "https://github.com/Hextris/hextris",
+      "source_file": "agents/02_开源项目.md",
+      "note": "不要直接复制商业发布版本"
+    },
+    {
+      "name": "Three.js Examples",
+      "category": "open-source",
+      "type": "3D 模型",
+      "scene": "3D 模型、光影、后处理、动画等独立演示",
+      "free": "免费",
+      "license": "源码及模型许可需分别核验",
+      "official_url": "https://threejs.org/examples/",
+      "source_file": "agents/02_开源项目.md",
+      "note": "示例是图形演示，不是完整游戏架构"
+    },
+    {
+      "name": "LÖVE 官方框架",
+      "category": "open-source",
+      "type": "Lua 2D 游戏框架与",
+      "scene": "Lua 2D 游戏框架与示例入口",
+      "free": "免费",
+      "license": "框架许可见官方；示例和素材另查",
+      "official_url": "https://love2d.org/",
+      "source_file": "agents/02_开源项目.md",
+      "note": "发布到网页不是默认路径"
+    },
+    {
+      "name": "itch.io Game Assets",
+      "category": "assets",
+      "type": "独立作者 2D/3D 美",
+      "scene": "独立作者 2D/3D 美术、UI、音效、字体",
+      "free": "免费与付费混合",
+      "license": "逐包许可",
+      "official_url": "https://itch.io/game-assets",
+      "source_file": "agents/03_资料库与数据源.md",
+      "note": "免费领取不等于商用或可再分发"
+    },
+    {
+      "name": "Google Fonts",
+      "category": "assets",
+      "type": "字体",
+      "scene": "字体、中文字体和界面排版",
+      "free": "免费",
+      "license": "逐字体查看许可证，常见 SIL OFL",
+      "official_url": "https://fonts.google.com/",
+      "source_file": "agents/03_资料库与数据源.md",
+      "note": "字体嵌入、改名和再分发有具体条件"
+    },
+    {
+      "name": "Game-icons.net",
+      "category": "assets",
+      "type": "技能",
+      "scene": "技能、物品、UI 图标",
+      "free": "免费",
+      "license": "逐项查看署名及许可",
+      "official_url": "https://game-icons.net/",
+      "source_file": "agents/03_资料库与数据源.md",
+      "note": "需要保持图标视觉统一"
+    },
+    {
+      "name": "KayKit",
+      "category": "assets",
+      "type": "低模角色",
+      "scene": "低模角色、道具、地牢和场景套装",
+      "free": "免费与付费混合",
+      "license": "逐包核验",
+      "official_url": "https://kaylousberg.itch.io/",
+      "source_file": "agents/03_资料库与数据源.md",
+      "note": "区分免费基础包与扩展包"
+    },
+    {
+      "name": "Sketchfab",
+      "category": "assets",
+      "type": "可下载模型与材质参考",
+      "scene": "可下载模型与材质参考",
+      "free": "免费与付费/外部商店混合",
+      "license": "逐模型查看许可与下载权限",
+      "official_url": "https://sketchfab.com/",
+      "source_file": "agents/03_资料库与数据源.md",
+      "note": "模型中可能包含第三方 IP"
+    },
+    {
+      "name": "Fab",
+      "category": "assets",
+      "type": "3D 模型",
+      "scene": "3D 模型、场景、插件与引擎资产",
+      "free": "免费与付费混合",
+      "license": "逐条查看 Fab 或其他许可证",
+      "official_url": "https://www.fab.com/",
+      "source_file": "agents/03_资料库与数据源.md",
+      "note": "注意编辑器插件、资产与再分发条款"
+    },
+    {
+      "name": "Unity Asset Store",
+      "category": "assets",
+      "type": "Unity 素材和工具插",
+      "scene": "Unity 素材和工具插件",
+      "free": "免费与付费混合",
+      "license": "商店条款及条目许可",
+      "official_url": "https://assetstore.unity.com/",
+      "source_file": "agents/03_资料库与数据源.md",
+      "note": "Seat/扩展类许可可能不同"
+    },
+    {
+      "name": "Godot 官方文档",
+      "category": "reference",
+      "type": "节点",
+      "scene": "节点、场景、脚本、导出和首个 2D 游戏",
+      "free": "免费",
+      "license": "文档许可按站点说明",
+      "official_url": "https://docs.godotengine.org/en/stable/",
+      "source_file": "agents/08_官方文档与教程.md",
+      "note": "stable 随版本变化，固定具体版本"
+    },
+    {
+      "name": "Phaser 官方文档",
+      "category": "reference",
+      "type": "网页 2D 游戏框架指南",
+      "scene": "网页 2D 游戏框架指南与 API",
+      "free": "免费",
+      "license": "文档及代码许可按官方说明",
+      "official_url": "https://docs.phaser.io/",
+      "source_file": "agents/08_官方文档与教程.md",
+      "note": "不要混用 Phaser 3 与 4 代码"
+    },
+    {
+      "name": "Three.js Docs",
+      "category": "reference",
+      "type": "网页 3D",
+      "scene": "网页 3D、相机、动画、材质、加载器",
+      "free": "免费",
+      "license": "文档与代码许可分别核验",
+      "official_url": "https://threejs.org/docs/",
+      "source_file": "agents/08_官方文档与教程.md",
+      "note": "物理与游戏状态需额外设计"
+    },
+    {
+      "name": "MDN Web Docs",
+      "category": "reference",
+      "type": "网页输入",
+      "scene": "网页输入、Canvas、Web Audio、存储等",
+      "free": "免费",
+      "license": "查看各内容许可",
+      "official_url": "https://developer.mozilla.org/",
+      "source_file": "agents/08_官方文档与教程.md",
+      "note": "不要把 localStorage 当安全数据库"
+    },
+    {
+      "name": "Game Programming Patterns",
+      "category": "reference",
+      "type": "状态机",
+      "scene": "状态机、组件、对象池、事件队列等",
+      "free": "在线阅读；其他版本另查",
+      "license": "阅读与再发布权利不同",
+      "official_url": "https://gameprogrammingpatterns.com/",
+      "source_file": "agents/08_官方文档与教程.md",
+      "note": "小项目不必先搭复杂架构"
+    },
+    {
+      "name": "Game Development Guide",
+      "category": "reference",
+      "type": "引擎",
+      "scene": "引擎、工具与学习入口集合",
+      "free": "免费",
+      "license": "仓库许可及外链条款另查",
+      "official_url": "https://github.com/mikeroyal/Game-Development-Guide",
+      "source_file": "agents/08_官方文档与教程.md",
+      "note": "聚合项目可能包含过时链接"
+    },
+    {
+      "name": "Playwright",
+      "category": "reference",
+      "type": "浏览器自动化",
+      "scene": "浏览器自动化、截图、输入和测试",
+      "free": "免费开源工具",
+      "license": "官方仓库许可与依赖条款",
+      "official_url": "https://playwright.dev/",
+      "source_file": "agents/08_官方文档与教程.md",
+      "note": "无浏览器环境时不能宣称测试通过"
+    },
+    {
+      "name": "itch.io Creator Documentation",
+      "category": "reference",
+      "type": "独立游戏上传",
+      "scene": "独立游戏上传、HTML5 游戏与项目页面",
+      "free": "服务条件见官方",
+      "license": "平台条款",
+      "official_url": "https://itch.io/docs/creators/",
+      "source_file": "agents/08_官方文档与教程.md",
+      "note": "付费、税务、发布合规单独核验"
+    },
+    {
+      "name": "OpenAI Codex",
+      "category": "tools",
+      "type": "代码修改",
+      "scene": "代码修改、开发任务、测试与迭代",
+      "free": "账户/额度/计划条件变化",
+      "license": "服务条款；生成内容另行判断",
+      "official_url": "https://openai.com/codex/",
+      "source_file": "agents/04_AI工具链.md",
+      "note": "不同客户端工具权限不同"
+    },
+    {
+      "name": "Claude Code",
+      "category": "tools",
+      "type": "终端编程 Agent 与",
+      "scene": "终端编程 Agent 与项目开发",
+      "free": "账户/额度/计划条件变化",
+      "license": "服务条款",
+      "official_url": "https://code.claude.com/docs/",
+      "source_file": "agents/04_AI工具链.md",
+      "note": "不要在无授权时执行命令或上传代码"
+    },
+    {
+      "name": "Cursor",
+      "category": "tools",
+      "type": "AI 编程编辑器",
+      "scene": "AI 编程编辑器、跨文件修改",
+      "free": "免费/付费与额度见官方",
+      "license": "服务条款",
+      "official_url": "https://cursor.com/",
+      "source_file": "agents/04_AI工具链.md",
+      "note": "编辑器权限、模型与额度不同"
+    },
+    {
+      "name": "Blender",
+      "category": "tools",
+      "type": "3D 模型",
+      "scene": "3D 模型、UV、材质、骨骼和动画编辑",
+      "free": "免费",
+      "license": "软件 GPL；导出资产的权利独立判断",
+      "official_url": "https://www.blender.org/",
+      "source_file": "agents/04_AI工具链.md",
+      "note": "不必为首个灰盒制作复杂模型"
+    },
+    {
+      "name": "GIMP",
+      "category": "tools",
+      "type": "2D 素材裁切",
+      "scene": "2D 素材裁切、透明背景和图像编辑",
+      "free": "免费",
+      "license": "软件许可证见官方",
+      "official_url": "https://www.gimp.org/",
+      "source_file": "agents/04_AI工具链.md",
+      "note": "软件开源不意味着输入素材可商用"
+    },
+    {
+      "name": "LibreSprite",
+      "category": "tools",
+      "type": "像素画和精灵动画编辑",
+      "scene": "像素画和精灵动画编辑",
+      "free": "免费",
+      "license": "软件许可见官方仓库",
+      "official_url": "https://libresprite.github.io/",
+      "source_file": "agents/04_AI工具链.md",
+      "note": "检查导出图集与锚点"
+    },
+    {
+      "name": "Audacity",
+      "category": "tools",
+      "type": "音频裁切",
+      "scene": "音频裁切、降噪、音量归一",
+      "free": "免费",
+      "license": "软件许可证见官方",
+      "official_url": "https://www.audacityteam.org/",
+      "source_file": "agents/04_AI工具链.md",
+      "note": "音频来源授权另查"
+    },
+    {
+      "name": "ChatGPT Images",
+      "category": "tools",
+      "type": "游戏概念图",
+      "scene": "游戏概念图、素材草稿与视觉参考",
+      "free": "账户/额度条件变化",
+      "license": "生成内容和服务条款另查",
+      "official_url": "https://openai.com/",
+      "source_file": "agents/04_AI工具链.md",
+      "note": "生成图不自动满足精灵图集或商用授权要求"
+    },
+    {
+      "name": "Meshy",
+      "category": "tools",
+      "type": "文字或图片生成 3D 模",
+      "scene": "文字或图片生成 3D 模型与纹理",
+      "free": "免费/付费额度见官方",
+      "license": "按计划与服务条款核验",
+      "official_url": "https://www.meshy.ai/",
+      "source_file": "agents/04_AI工具链.md",
+      "note": "不保证生成资产可直接使用或可商用"
+    },
+    {
+      "name": "Tripo",
+      "category": "tools",
+      "type": "图生/文生 3D 资产候",
+      "scene": "图生/文生 3D 资产候选",
+      "free": "免费/付费额度见官方",
+      "license": "按计划与服务条款核验",
+      "official_url": "https://www.tripo3d.ai/",
+      "source_file": "agents/04_AI工具链.md",
+      "note": "注意隐私、上传与模型许可"
+    },
+    {
+      "name": "Suno",
+      "category": "tools",
+      "type": "生成背景音乐草稿和曲目",
+      "scene": "生成背景音乐草稿和曲目",
+      "free": "免费/付费额度见官方",
+      "license": "按生成时计划和服务条款核验",
+      "official_url": "https://suno.com/",
+      "source_file": "agents/04_AI工具链.md",
+      "note": "免费生成不应默认具备商用授权"
+    },
+    {
+      "name": "Phaser 官方引擎 Skills",
+      "category": "skills",
+      "type": "Phaser 场景",
+      "scene": "Phaser 场景、输入、物理、动画等专项指导",
+      "free": "仓库可访问；执行成本另计",
+      "license": "查看仓库 LICENSE 与工具条款",
+      "official_url": "https://github.com/phaserjs/phaser/tree/master/skills",
+      "source_file": "agents/05_Skills合集.md",
+      "note": "不要把 Phaser 4 指南用于 Phaser 3"
+    },
+    {
+      "name": "Meng To — Pixel Game",
+      "category": "skills",
+      "type": "浏览器像素动作游戏与反馈",
+      "scene": "浏览器像素动作游戏与反馈设计",
+      "free": "仓库可访问；执行成本另计",
+      "license": "核验仓库许可及依赖",
+      "official_url": "https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/pixel-game/SKILL.md",
+      "source_file": "agents/05_Skills合集.md",
+      "note": "完整技能可能超出小型项目范围"
+    },
+    {
+      "name": "Setcode Gamedev Skills",
+      "category": "skills",
+      "type": "游戏设计",
+      "scene": "游戏设计、Godot 开发与 Blender 资产工作流",
+      "free": "仓库可访问；执行成本另计",
+      "license": "查看仓库许可及 MCP 依赖",
+      "official_url": "https://github.com/setcodes/gamedev-skills",
+      "source_file": "agents/05_Skills合集.md",
+      "note": "外部连接器需要额外授权"
+    },
+    {
+      "name": "OpenAI Game Studio",
+      "category": "skills",
+      "type": "网页游戏任务分类",
+      "scene": "网页游戏任务分类、技术基础及专门技能",
+      "free": "仓库可访问；执行成本另计",
+      "license": "查看插件许可及服务条件",
+      "official_url": "https://github.com/openai/plugins/tree/main/plugins/game-studio",
+      "source_file": "agents/05_Skills合集.md",
+      "note": "不同产品环境未必支持该插件"
+    },
+    {
+      "name": "Anthropic web-artifacts-builder",
+      "category": "skills",
+      "type": "网页交互原型",
+      "scene": "网页交互原型、构建和视觉检查（通用）",
+      "free": "仓库可访问；执行成本另计",
+      "license": "查看对应 Skill 许可",
+      "official_url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+      "source_file": "agents/05_Skills合集.md",
+      "note": "非游戏专用技能；不要无条件运行初始化脚本"
+    },
+    {
+      "name": "Agent Skills Specification",
+      "category": "reference",
+      "type": "SKILL.md 格式",
+      "scene": "SKILL.md 格式、目录、元数据、脚本与参考资料规范",
+      "free": "免费阅读",
+      "license": "站点许可另查",
+      "official_url": "https://agentskills.io/specification",
+      "source_file": "agents/08_官方文档与教程.md",
+      "note": "格式兼容不代表每个客户端工具都相同"
+    }
+  ]
+}

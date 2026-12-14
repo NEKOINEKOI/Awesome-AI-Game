@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="100%" role="img" aria-label="心流与难度" style="font-family:'PingFang SC','Microsoft YaHei',sans-serif">
+  <rect x="0" y="0" width="760" height="280" fill="#fbf9ff"/>
+  <text x="20" y="26" font-size="13" fill="#9b7dd4" font-weight="600" letter-spacing="1">心流与难度</text>
+  <text x="20" y="46" font-size="12" fill="#4f5870">太简单无聊，太难焦虑，刚好最上瘾</text>
+  <line x1="90" y1="230" x2="700" y2="230" stroke="#9b7dd4" stroke-width="1.5"/>
+  <line x1="90" y1="230" x2="90" y2="60" stroke="#9b7dd4" stroke-width="1.5"/>
+  <polygon points="90,230 90,190 640,70 700,70 700,130 150,230" fill="#f5f0ff" stroke="none"/>
+  <line x1="90" y1="210" x2="660" y2="90" stroke="#5b21a8" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="400" y="150" font-size="14" fill="#5b21a8" font-weight="700" transform="rotate(-11 400 150)">心流区 · 踮脚够得着</text>
+  <text x="300" y="85" font-size="14" fill="#25163d" font-weight="600">挑战太高 → 焦虑</text>
+  <text x="300" y="215" font-size="14" fill="#25163d" font-weight="600">挑战太低 → 无聊</text>
+  <text x="640" y="252" font-size="12" fill="#4f5870">玩家能力 →</text>
+</svg>
