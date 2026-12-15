@@ -1,78 +1,110 @@
-# Awesome AI Game · 零基础 AI 游戏开发知识库
+# Awesome AI Game
 
-**人类看得懂，AI Agent 用得上。**
+A beginner’s guide to making your first game with an AI coding assistant. Pick a small idea, estimate the work, and build something a friend can play.
 
-想做游戏，但不会编程、不懂游戏引擎、不知道去哪找素材？这份知识库整理了游戏基础认知、技术选型、开发工作流、开源项目、免费素材、AI 工具、Skills 和避坑经验。你可以自己阅读，也可以让具备文件读取能力的 Agent 按需查询。
+**[Read online](https://nekoinekoi.github.io/Awesome-AI-Game/) · [Copy the agent prompt](#use-with-an-ai-agent) · [Download ZIP](https://github.com/NEKOINEKOI/Awesome-AI-Game/archive/refs/heads/main.zip)**
 
-由 **TOMOAI · 智井AI** 整理维护。当前为 V0.1 初版，持续完善。
+The handbook and source notes are in **Simplified Chinese**. The prompt below asks your agent to explain them in your language. You can read the handbook without installing anything.
 
-公众号：智井AI
+## Where should I start?
 
-**在线阅读**：网页版叫「AI 游戏白皮书」。访问 `https://nekoinekoi.github.io/Awesome-AI-Game/` 可直接以网页形式阅读全部「给人看」的内容（侧边栏目录、全文搜索、紫色主题）。网页由 `docs/index.html` 生成；源文件变动后运行 `pip install markdown && python docs/build_site.py` 更新（在仓库根目录执行）。
-
-## 快速开始
-
-| 我想做什么 | 从这里开始 |
+| I want to… | Open this |
 | --- | --- |
-| 我完全没做过游戏 | [零基础路线图](humans/04_零基础AI做游戏路线图.md) |
-| 我想了解已发售游戏的做法和收入 | [商业游戏案例库](humans/07_商业游戏案例库.md) |
-| 我想算时间和预算 | [新手工期与成本](humans/08_新手工期与成本.md) |
-| 我想知道热门小游戏怎么玩、做一个要多少钱 | [案例拆解与预算](humans/06_热门AI小游戏拆解与预算.md) |
-| 我不知道有哪些游戏类型 | [类型总览](humans/02_游戏类型总览.md) |
-| 我想知道游戏为什么好玩 | [机制百科](humans/mechanics/README.md) |
-| 我不知道选哪个技术 | [技术选型指南](humans/05_游戏技术选型指南.md) |
-| 我想让 AI 帮我做游戏 | [启动提示词](agents/00_启动提示词.md) |
-| 我只想找素材或 Skill | [资源导航](agents/03_资料库与数据源.md) · [Skills 合集](agents/05_Skills合集.md) |
+| Make my first game | [Beginner roadmap](humans/04_零基础AI做游戏路线图.md) · [From idea to release](humans/01_游戏开发全链路.md) |
+| Try a small project tonight | [Run a weekend market stall in one HTML file](https://nekoinekoi.github.io/Awesome-AI-Game/#page-48) |
+| See how developers used AI in shipped games | [Lost Bitcoin, Shelf-Made Tycoon and Slotbound](https://nekoinekoi.github.io/Awesome-AI-Game/#page-49) |
+| Estimate time and cost | [Planning examples for 10 game types](https://nekoinekoi.github.io/Awesome-AI-Game/#page-50) |
+| Publish and get paid as an individual | [Six distribution routes, payouts and licensing](https://nekoinekoi.github.io/Awesome-AI-Game/#page-51) |
+| Find an idea worth playing twice | [Genre overview](humans/02_游戏类型总览.md) · [18 genres](humans/genres/README.md) · [Game mechanics](humans/mechanics/README.md) |
+| Choose a tool or understand a term | [Technology guide](humans/05_游戏技术选型指南.md) · [Glossary](humans/03_游戏术语词典.md) |
 
-## 给人看的游戏认知
+## Use with an AI agent
 
-- [游戏开发全链路](humans/01_游戏开发全链路.md)
-- [游戏类型总览](humans/02_游戏类型总览.md) · [类型百科](humans/genres/README.md)
-- [游戏术语词典](humans/03_游戏术语词典.md)
-- [零基础 AI 做游戏路线图](humans/04_零基础AI做游戏路线图.md)
-- [游戏技术选型指南](humans/05_游戏技术选型指南.md)
-- [游戏机制百科](humans/mechanics/README.md)
+**Paste this into an agent that can read public GitHub files.** It works as a first request without filling in a template. If you already have a game idea, replace the first paragraph.
 
-## 给 Agent 用的资料
+```text
+I'm new to game development. I have two hours tonight, a browser and
+no budget. Help me plan a tiny game where I run a weekend market stall.
+Reply in the language I normally use with you.
 
-- [AGENTS.md](AGENTS.md)：检索规则和执行边界
-- [启动提示词](agents/00_启动提示词.md) · [开发工作流](agents/01_开发工作流.md)
-- [开源项目](agents/02_开源项目.md) · [资料库与数据源](agents/03_资料库与数据源.md)
-- [AI 工具链](agents/04_AI工具链.md) · [Skills 合集](agents/05_Skills合集.md)
-- [提示词库](agents/06_提示词库.md) · [避坑指南](agents/07_避坑指南.md) · [官方文档与教程](agents/08_官方文档与教程.md)
-- [资源收录标准](templates/资源收录标准.md) · [机器可读索引](data/resources.json)
+Use https://github.com/NEKOINEKOI/Awesome-AI-Game as a read-only reference.
+Read README.md and AGENTS.md first. Then open these files on main:
+- agents/00_启动提示词.md
+- humans/06_热门AI小游戏拆解与预算.md
+- humans/08_新手工期与成本.md
 
-这两个入口只代表阅读方式，全部资料均可供人类和 Agent 查阅。
+If you cannot read a file, name it and ask me to attach it.
+Cite the files you actually used and explain one rule from the stall example.
 
-## 如何交给自己的 Agent
+Give me a one-screen plan: what the player does, what makes a choice
+interesting, how a round ends, and what to leave out tonight.
+Break the two hours into tasks and give me three ways to test the result.
+Stop after the plan. Do not install tools or modify files yet.
+```
 
-1. 下载仓库 ZIP、克隆仓库，或让 Agent 在具备网络访问能力时读取仓库。
-2. 将知识库放在游戏项目之外的独立目录，或以只读方式提供给 Agent。
-3. 复制启动提示词，填写游戏想法、目标平台、预算和开发经验。
-4. 让 Agent 先输出最小可玩方案，再开始开发。没有读取权限时，手动提供所需 Markdown。
+**What should come back?** A useful answer explains why skipping an early order might earn you more money later. If you only get a generic list of engines, check that your agent could read the [worked example](humans/06_热门AI小游戏拆解与预算.md).
 
-仓库是参考资料，不是能够自动安装全部工具的 Skill；不保证任何 Agent 都能只靠一个链接获取全部文件。
+When the plan looks right, open an empty game folder outside this repository and send this follow-up.
 
-## 资源声明
+```text
+Build the agreed game in the empty game folder I opened, using one
+self-contained index.html file. Keep the handbook unchanged.
+Use no external services or paid assets. Tell me how to open the file,
+run as many of the three checks as you can, and flag anything I need to test.
+```
 
-资源可能随时间变化。收录不等于亲测、推荐所有用途或授权商用；请核验原始许可证、工具服务条款和实际版本。不要直接执行第三方 Skill 中的未知脚本。
+A repository link gives a capable agent a reference for this task. It does not install a skill, grant file access or permanently connect future chats.
 
-## 参与维护与授权
+## Get a local copy
 
-欢迎通过 Issues 提交失效链接、补充素材和可复现的踩坑经验；通过 PR 修改时请参照[资源收录标准](templates/资源收录标准.md)。
+**Without Git** · [Download the ZIP](https://github.com/NEKOINEKOI/Awesome-AI-Game/archive/refs/heads/main.zip), extract it, then open **docs/index.html** in your browser. Keep the assets folder beside it. Download a fresh ZIP when you want an update.
 
-原创文档采用 [CC BY-NC-SA 4.0](LICENSE)。第三方链接、素材、代码、商标分别遵循原权利方条款。使用知识学习或独立创作游戏，不会仅因参考本仓库而自动使游戏适用此许可证；复制、改编本文档或第三方素材时另行核验授权。
+**With Git** · Run these commands in the folder where you keep reference material.
 
----
+```sh
+git clone https://github.com/NEKOINEKOI/Awesome-AI-Game.git
+cd Awesome-AI-Game
+```
 
-## 关注智井AI
+Open **docs/index.html** to read offline. To update a cloned copy, run `git pull --ff-only` inside `Awesome-AI-Game`.
 
-我是 TOMOAI（智井AI），持续分享 AI 工具测评和实战方法。如果这份知识库对你有帮助，欢迎关注公众号和视频号，也可以前往 [我的 GitHub 主页](https://github.com/NEKOINEKOI)浏览更多项目。
+**If your agent cannot browse GitHub**, give it read access to the extracted or cloned folder. Replace the GitHub URL in the prompt with the full folder path. For a chat that only accepts uploads, attach [README.md](README.md), [AGENTS.md](AGENTS.md), the [starter prompt](agents/00_启动提示词.md), [web game examples](humans/06_热门AI小游戏拆解与预算.md) and [budget guide](humans/08_新手工期与成本.md).
 
-<div align="center">
+## Reference library
 
-| 公众号「智井AI」 | 视频号「智井AI」 |
+| Folder | What you’ll find |
+| --- | --- |
+| [humans/](humans/) | Illustrated guides, case studies and budget examples |
+| [agents/](agents/) | [Workflow](agents/01_开发工作流.md) · [Prompt library](agents/06_提示词库.md) · [Common pitfalls](agents/07_避坑指南.md) |
+| [Projects and tools](agents/) | [Open source games](agents/02_开源项目.md) · [Assets](agents/03_资料库与数据源.md) · [AI tools](agents/04_AI工具链.md) · [Skills](agents/05_Skills合集.md) · [Official tutorials](agents/08_官方文档与教程.md) |
+| [data/resources.json](data/resources.json) | Machine-readable resource index for agents and scripts |
+
+## Contribute
+
+[Report a broken link or share a tested workflow](https://github.com/NEKOINEKOI/Awesome-AI-Game/issues). For new resources, follow the [inclusion criteria](templates/资源收录标准.md).
+
+<details>
+<summary>Rebuild the website after editing the handbook</summary>
+
+Run from the repository root with Python 3 in your development environment.
+
+```sh
+python -m pip install Markdown
+python docs/build_site.py
+```
+
+Check the generated `docs/index.html` in your browser. Register new pages in `docs/build_site.py` so they appear in navigation and search.
+
+</details>
+
+## License
+
+Original documentation is licensed under [CC BY-NC-SA 4.0](LICENSE). Learning from the guide does not automatically apply that license to a game you create independently. Check the terms before reusing text, code or assets. Third-party resources retain their own licenses. Review external scripts before running them.
+
+## About TOMOAI
+
+Maintained by [TOMOAI · 智井AI](https://github.com/NEKOINEKOI). Follow along for AI tool reviews and practical projects.
+
+| WeChat Official Account · 智井AI | WeChat Channels · 智井AI |
 | :---: | :---: |
-| <img src="./docs/assets/wechat-public-account.png" alt="智井AI 公众号二维码" width="240" /> | <img src="./docs/assets/video-channel.png" alt="智井AI 视频号二维码" width="240" /> |
-
-</div>
+| <img src="./docs/assets/wechat-public-account.png" alt="TOMOAI WeChat Official Account" width="240" /> | <img src="./docs/assets/video-channel.png" alt="TOMOAI WeChat Channels" width="240" /> |

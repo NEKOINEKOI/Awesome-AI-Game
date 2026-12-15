@@ -52,7 +52,8 @@ GROUPS = [
     ]),
     ("cases", "案例拆解", [("网页小游戏与预算", "humans/06_热门AI小游戏拆解与预算.md"),
         ("商业游戏案例库", "humans/07_商业游戏案例库.md"),
-        ("新手工期与成本", "humans/08_新手工期与成本.md")]),
+        ("新手工期与成本", "humans/08_新手工期与成本.md"),
+        ("个人开发者发行与变现", "humans/09_个人开发者发行与变现.md")]),
 ]
 
 PAGES = []
@@ -146,7 +147,7 @@ for x,y in [(121,164),(263,111),(319,86),(440,275),(54,104)]:
  art+=f'<path fill="#8253dd" d="M{x} {y}h5v7h7v5h-7v7h-5v-7h-7v-5h7z"/>'
 art+='''<path d="M374 148V50" stroke="#302251" stroke-width="6"/><path fill="#8151dc" d="M377 50h62l-14 18 14 18h-62z"/>
 <path fill="#301c5d" d="M190 161v-20h10v10h24v-10h10v20h7v30h-8v14h-12v-9h-18v9h-12v-14h-8v-30z"/><path stroke="white" stroke-width="5" d="M211 164v10m15-10v10"/><path stroke="#ff836b" stroke-width="7" d="M188 184h49m-48 0h-24v-8h-15"/></svg>'''
-links=''.join(f'<a href="#page-{n}"><em>{l}</em>{t}<span>{u}</span><b>↗</b></a>' for n,l,t,u in [(49,'CASE','三款 Steam 游戏，AI 做了多少？','玩法、销量与开发经历'),(50,'PLAN','第一款游戏要做多久，花多少钱？','10 类游戏工期与成本算例'),(1,'PLAY','找一个喜欢的玩法','浏览 18 种游戏类型'),(40,'TOOLS','挑工具和素材','模型、音效与字体')])
+links=''.join(f'<a href="#page-{n}"><em>{l}</em>{t}<span>{u}</span><b>↗</b></a>' for n,l,t,u in [(49,'CASE','三款 Steam 游戏，AI 做了多少？','玩法、销量与开发经历'),(50,'PLAN','第一款游戏要做多久，花多少钱？','10 类游戏工期与成本算例'),(51,'SELL','没注册公司，游戏怎么赚钱？','六条发行路径与收款条件'),(1,'PLAY','找一个喜欢的玩法','浏览 18 种游戏类型'),(40,'TOOLS','挑工具和素材','模型、音效与字体')])
 COVER = f"""
 <section class="page cover" id="cover" data-group="start">
 <div class="stage"><div><small>TOMOAI  /  新手指南</small><h1>从零开始，<br>做个小游戏。</h1><p>选一个玩法，让 AI 帮你写代码。<br>做出一个能发给朋友试玩的网页游戏。</p><a class="start" href="#page-3">零基础路线图　→</a>　 <a href="#page-0" style="color:inherit;font-size:14px">开发全流程</a></div>{art}</div><div class="list">{links}</div>
