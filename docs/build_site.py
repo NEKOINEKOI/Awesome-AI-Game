@@ -50,6 +50,7 @@ GROUPS = [
         ("提示词库",     "agents/06_提示词库.md"),
         ("避坑指南",     "agents/07_避坑指南.md"),
     ]),
+    ("cases", "案例拆解", [("热门 AI 小游戏与预算", "humans/06_热门AI小游戏拆解与预算.md")]),
 ]
 
 PAGES = []
@@ -131,19 +132,22 @@ for gk, gname, items in GROUPS:
         f'{"".join(links)}</div>'
     )
 
-COVER = """
+import random
+rng = random.Random(7)
+art='<svg aria-hidden="true" class="art" viewBox="0 0 500 400"><circle cx="266" cy="197" r="179" fill="#ede6ff"/>'
+for x,y,h in [(20,251,72),(172,205,76),(319,148,100)]:
+ for a in range(0,128,8):
+  for b in range(0,h,8):
+   c=rng.choice(['#54359c','#49318a','#49277e']) if b>16 else rng.choice(['#9664ec','#b396ff']) if b else '#d3ff75'
+   art+=f'<path fill="{c}" d="M{x+a} {y+b}h8v8h-8z"/>'
+for x,y in [(121,164),(263,111),(319,86),(440,275),(54,104)]:
+ art+=f'<path fill="#8253dd" d="M{x} {y}h5v7h7v5h-7v7h-5v-7h-7v-5h7z"/>'
+art+='''<path d="M374 148V50" stroke="#302251" stroke-width="6"/><path fill="#8151dc" d="M377 50h62l-14 18 14 18h-62z"/>
+<path fill="#301c5d" d="M190 161v-20h10v10h24v-10h10v20h7v30h-8v14h-12v-9h-18v9h-12v-14h-8v-30z"/><path stroke="white" stroke-width="5" d="M211 164v10m15-10v10"/><path stroke="#ff836b" stroke-width="7" d="M188 184h49m-48 0h-24v-8h-15"/></svg>'''
+links=''.join(f'<a href="#page-{n}"><em>{l}</em>{t}<span>{u}</span><b>↗</b></a>' for n,l,t,u in [(48,'CASE','热门小游戏，做一个要多少钱？','从职场模拟到网页飞行'),(1,'PLAY','找一个喜欢的玩法','浏览 18 种游戏类型'),(40,'TOOLS','挑工具和素材','模型、音效与字体')])
+COVER = f"""
 <section class="page cover" id="cover" data-group="start">
-  <div class="edition">
-    <div class="edition-meta"><span>由 TOMOAI · 智井AI 整理</span><span>一本关于做游戏的入门指南</span></div>
-    <div class="edition-feature">
-      <div class="edition-intro"><span class="edition-kicker">写给想做游戏的你</span><h1>让想法<br>成为游戏。</h1><p>做游戏并不需要一开始就懂得所有技术。从一个小小的玩法出发，借助 AI，一步步把它变成可以分享的作品。</p><a class="edition-action" href="#page-3">开始阅读零基础路线图 <span aria-hidden="true">→</span></a></div>
-      <aside class="edition-aside"><h2>从这里翻开</h2><a href="#page-3"><small>入门</small><b>我还没有做过游戏 <span>↗</span></b></a><a href="#page-1"><small>灵感</small><b>我想找一个游戏点子 <span>↗</span></b></a><a href="#page-24"><small>理解玩法</small><b>我想弄明白游戏机制 <span>↗</span></b></a><a href="#page-39"><small>动手制作</small><b>我需要工具和素材 <span>↗</span></b></a></aside>
-    </div>
-    <section class="journey" aria-labelledby="journey-title"><div class="journey-heading"><div><span class="edition-kicker">从想法到可玩作品</span><h2 id="journey-title">你的第一款游戏，<br>可以这样开始。</h2></div><p>不用先掌握所有知识。按自己的进度，从需要的那一步开始。</p></div>
-      <div class="journey-steps"><a href="#page-1"><span>01</span><h3>找到想做的游戏</h3><p>先把想法缩小成一句话，确定玩家要做什么。</p><b>认识游戏类型 →</b></a><a href="#page-4"><span>02</span><h3>选一条制作路线</h3><p>根据目标平台和经验，挑选合适的工具。</p><b>查看技术选型 →</b></a><a href="#page-3"><span>03</span><h3>做出第一个版本</h3><p>与 AI 一起拆解任务，先让核心玩法跑起来。</p><b>打开零基础路线图 →</b></a><a href="#page-47"><span>04</span><h3>测试并继续完善</h3><p>让别人试一试，找到卡住的地方，再逐步改进。</p><b>看看常见问题 →</b></a></div>
-    </section>
-    <div class="edition-end"><span>游戏认知 · 制作方法 · 工具资源</span><span>免费开放阅读</span></div>
-  </div>
+<div class="stage"><div><small>TOMOAI  /  新手指南</small><h1>从零开始，<br>做个小游戏。</h1><p>选一个玩法，让 AI 帮你写代码。<br>做出一个能发给朋友试玩的网页游戏。</p><a class="start" href="#page-3">零基础路线图　→</a>　 <a href="#page-0" style="color:inherit;font-size:14px">开发全流程</a></div>{art}</div><div class="list">{links}</div>
 </section>
 """
 
@@ -350,6 +354,26 @@ CSS += '\n.follow-github{display:inline-block;margin-top:16px;padding-bottom:4px
 
 CSS += '\n.follow-codes figure a{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:3/4;background:#fff}.follow-codes img{width:100%;height:100%;object-fit:contain}\n'
 
+CSS += """
+body:has(#cover.active),body:has(#cover.active) .topbar{background:#fcfbff!important}
+.logo:before{content:"✜";color:#7646cf;margin-right:10px}
+body:has(#cover.active) .sidebar:not(.open){display:none}
+body:has(#cover.active) .main{margin:auto!important;padding:0 5vw!important;max-width:1260px!important}
+#cover{padding:0!important;max-width:none!important;background:transparent!important;border:none!important}
+#cover .stage{display:flex;align-items:center;position:relative;min-height:455px;justify-content:space-between;margin-top:30px}
+#cover .stage h1{font:850 clamp(40px,5vw,74px)/1.17 "Microsoft YaHei";letter-spacing:-.055em;margin:20px 0;color:inherit;border:0;padding:0}
+#cover .stage p{font:16px/1.9 "Microsoft YaHei";color:inherit;margin:0 0 30px;opacity:.83}
+#cover .stage small{font: bold 13px monospace;letter-spacing:2px;color:inherit}
+#cover .start{display:inline-block;background:#6334bd;color:white;padding:11px 22px;border-radius:7px;font-weight:bold}
+#cover a:hover{opacity:.7;text-decoration:none}
+#cover .art{width:49%;flex:none}
+#cover .list a{display:flex;align-items:center;gap:3vw;padding:19px 0;border-top:1px solid #bab3cc;color:#221931;font-size:19px;font-weight:bold}
+#cover .list span{font:14px "Microsoft YaHei";color:#706480}
+#cover .list b{margin-left:auto;color:#6537b7}
+#cover .list em{font:14px monospace;color:#7346bc}
+#cover .list{margin:34px 0 70px}
+@media(max-width:760px){#cover .stage{flex-direction:column!important;align-items:start;padding:12px 0!important}#cover .art{width:min(90%,340px);align-self:center;margin-top:20px}#cover .list span{display:none}#cover .list a{font-size:15px}}
+"""
 HTML = """<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
