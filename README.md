@@ -16,6 +16,8 @@ The handbook and source notes are in **Simplified Chinese**. The prompt below as
 | Estimate time and cost | [Planning examples for 10 game types](https://nekoinekoi.github.io/Awesome-AI-Game/#page-50) |
 | Publish and get paid as an individual | [Six distribution routes, payouts and licensing](https://nekoinekoi.github.io/Awesome-AI-Game/#page-51) |
 | Find an idea worth playing twice | [Genre overview](humans/02_游戏类型总览.md) · [18 genres](humans/genres/README.md) · [Game mechanics](humans/mechanics/README.md) |
+| Design a portrait H5 mini-game | [Five mechanic families and AI specs](humans/10_竖屏小游戏机制与复刻.md) |
+| Lock a consistent art style for AI assets | [Visual styles and prompt skeleton](humans/11_游戏美术风格与视觉提示词.md) |
 | Choose a tool or understand a term | [Technology guide](humans/05_游戏技术选型指南.md) · [Glossary](humans/03_游戏术语词典.md) |
 
 ## Use with an AI agent
