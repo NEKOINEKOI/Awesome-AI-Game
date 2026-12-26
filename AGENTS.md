@@ -15,6 +15,8 @@
 | 玩法与手感 | `humans/genres/README.md`、`humans/mechanics/README.md`，按相关条目深入 |
 | 竖屏小游戏选型与复刻 | `humans/10_竖屏小游戏机制与复刻.md` |
 | 画风与视觉提示词 | `humans/11_游戏美术风格与视觉提示词.md`、`agents/06_提示词库.md` |
+| 声音与动作反馈 | `humans/12_游戏声音与反馈.md`、`agents/07_避坑指南.md` |
+| 试玩与验收 | `humans/13_试玩与验收.md`、`mechanics/08_游戏手感.md` |
 | 技术决策 | `humans/05_游戏技术选型指南.md` |
 | 找模型、音效、字体 | `agents/03_资料库与数据源.md`、`data/resources.json` |
 | 代码参考 | `agents/02_开源项目.md`、`agents/08_官方文档与教程.md` |
