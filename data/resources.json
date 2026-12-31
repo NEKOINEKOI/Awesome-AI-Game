@@ -472,6 +472,34 @@
       "source_file": "agents/02_开源项目.md"
     },
     {
+      "name": "飞进梵高的田野（van-gogh-field）",
+      "category": "open-source",
+      "type": "浏览器第三人称 3D 飞行收集小游戏",
+      "scene": "全场景程序化建模与 canvas 程序化贴图；Blender 脚本建模；自动试玩/截图/验证工具链；单文件 dist/index.html 双击即玩",
+      "free": "开源免费，在线可直接试玩",
+      "license": "原创（TOMOAI·智井），仅供个人学习与自用，禁止商用；村庄模型来自 Polyfork Medieval Village Kit（CC BY 4.0）",
+      "official_url": "https://github.com/NEKOINEKOI/van-gogh-field",
+      "extra_urls": [
+        "https://nekoinekoi.github.io/van-gogh-field/"
+      ],
+      "source_file": "agents/02_开源项目.md",
+      "note": "本库作者自己的项目"
+    },
+    {
+      "name": "蓝眼泪脆皮捏捏原型（blue-tear-squishy）",
+      "category": "open-source",
+      "type": "单场景 3D 解压互动原型（three.js）",
+      "scene": "约 700 粒子简化流体、染料输运发光、弹簧环碎裂演出、多层透明排序；三文件零构建零依赖，双击即玩",
+      "free": "开源免费，在线可直接试玩",
+      "license": "原创（TOMOAI·智井），仅供个人学习与自用，禁止商用，不保证任何效果",
+      "official_url": "https://github.com/NEKOINEKOI/blue-tear-squishy",
+      "extra_urls": [
+        "https://nekoinekoi.github.io/blue-tear-squishy/"
+      ],
+      "source_file": "agents/02_开源项目.md",
+      "note": "本库作者自己的项目"
+    },
+    {
       "name": "itch.io Game Assets",
       "category": "assets",
       "type": "独立作者 2D/3D 美",
