@@ -438,6 +438,40 @@
       "note": "发布到网页不是默认路径"
     },
     {
+      "name": "电子捏捏（online-squishy-model）",
+      "category": "open-source",
+      "type": "浏览器 3D 解压玩具（软体/脆壳/流体）",
+      "scene": "戳捏压手势、可碎蜡壳、史莱姆流体；单个 index.html 无构建；含微信小游戏移植；AI 辅助开发参考",
+      "free": "开源免费，在线可直接试玩",
+      "license": "MIT（GitHub 官方标注）",
+      "official_url": "https://github.com/yangtianxu920-arch/online-squishy-model",
+      "extra_urls": [
+        "https://yangtianxu920-arch.github.io/online-squishy-model/"
+      ],
+      "source_file": "agents/02_开源项目.md"
+    },
+    {
+      "name": "脆皮捏捏 Pro（crispy-squishy-pro）",
+      "category": "open-source",
+      "type": "电子捏捏深度升级版（3D ASMR 解压网页应用）",
+      "scene": "真碎壳物理/剥壳手势/冷藏温度/DIY 淋蜡工坊/立体声 ASMR/一键录屏；手机触屏与 iPad 适配",
+      "free": "开源免费，纯前端零构建",
+      "license": "MIT（GitHub 官方标注）",
+      "official_url": "https://github.com/liuhaobin350-afk/crispy-squishy-pro",
+      "source_file": "agents/02_开源项目.md",
+      "note": "基于电子捏捏（MIT）升级，可与原仓库对照学习改动"
+    },
+    {
+      "name": "Anime Meadow",
+      "category": "open-source",
+      "type": "纯代码构建的二次元风格 3D 景观（Clay Engine）",
+      "scene": "草地/树木/岩石/天空/光照/声音全由代码生成；程序化生成与场景氛围参考；需 Clay 0.5.11",
+      "free": "开源免费",
+      "license": "MIT（GitHub 官方标注）",
+      "official_url": "https://github.com/andrewtdiz/anime-meadow",
+      "source_file": "agents/02_开源项目.md"
+    },
+    {
       "name": "itch.io Game Assets",
       "category": "assets",
       "type": "独立作者 2D/3D 美",
